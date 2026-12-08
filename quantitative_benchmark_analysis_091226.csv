@@ -1,0 +1,9 @@
+Database,Algorithm,Build (s),Memory (MiB),Batch mean (ms/query),Batch throughput (QPS),Recall@5 vs KNN (%)
+text,KNN (Exact),0.02,177.1,2.02,556.4,100.0
+text,FAISS Flat,0.15,177.1,1.67,710.5,99.02
+text,FAISS IVF,13.46,179.8,1.61,668.0,98.42
+text,FAISS HNSW,151.51,213.1,1.49,753.0,98.94
+image,KNN (Exact),0.04,177.1,2.05,553.5,100.0
+image,FAISS Flat,0.16,177.1,1.7,684.2,100.0
+image,FAISS IVF,12.45,179.8,1.37,776.0,95.8
+image,FAISS HNSW,123.51,213.1,1.43,775.7,94.42
