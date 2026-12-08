@@ -1,0 +1,13 @@
+numpy
+pandas
+torch
+torchvision
+open-clip-torch
+transformers
+huggingface-hub
+Pillow
+faiss-cpu
+scikit-learn
+pymongo
+python-dotenv
+matplotlib
