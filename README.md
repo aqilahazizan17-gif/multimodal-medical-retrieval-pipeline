@@ -110,7 +110,4 @@ International Islamic University Malaysia (IIUM)
 
 ## Disclaimer
 
-This project is intended for academic research and computational performance evaluation
-
-Technical Stack
--
+This project is intended for academic research and computational performance evaluation. It is not a clinical diagnostic tool.
